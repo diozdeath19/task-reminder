@@ -30,8 +30,8 @@
     "sinon": "7.4.1"
   },
   "dependencies": {
-    "@slack/rtm-api": "5.0.2",
-    "axios": "0.19.0",
+    "@slack/rtm-api": "7.0.4",
+    "axios": "1.16.0",
     "bluebird": "3.5.5",
     "config": "3.2.2",
     "mongodb": "3.3.0"
